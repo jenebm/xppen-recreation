@@ -57,4 +57,48 @@ body {
     bottom: 50px;
 }
 
+        .footer {
+            position: relative;
+            min-height: 400px;
+        }
+        .footer-img {
+            width: 100%;
+            height: 100%;
+            display: block;
+            object-fit: cover;
+            object-position: 20% top;
+        }
+        .footer-content {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            padding: 60px 0 30px;
+            z-index: 1;
+        }
+        .footer h5 {
+            font-family: 'Gilroy', sans-serif;
+            font-weight: bold;
+            font-size: 1.1rem;
+            margin-bottom: 20px;
+            color: #000000;
+        }
+        .footer ul {
+            list-style: none;
+            padding: 0;
+        }
+        .footer ul li {
+            margin-bottom: 12px;
+        }
+        .footer ul li a {
+            font-family: 'Gilroy', sans-serif;
+            color: #333333;
+            text-decoration: none;
+            font-size: 0.9rem;
+            transition: color 0.3s;
+        }
+        .footer ul li a:hover {
+            color: #ff6600;
+        }
+
 
